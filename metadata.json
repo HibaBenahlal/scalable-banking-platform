@@ -1,0 +1,6 @@
+{
+  "name": "Scalable Banking Platform",
+  "description": "Scalable banking microservices platform featuring Eureka service discovery and user management service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
